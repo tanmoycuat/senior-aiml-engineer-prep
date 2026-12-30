@@ -1,3 +1,5 @@
+"""Implements a minimal MCP server over stdio with one finance policy lookup tool."""
+
 from __future__ import annotations
 
 import json

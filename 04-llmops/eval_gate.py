@@ -1,3 +1,5 @@
+"""Runs a simple LLMOps quality gate using citation presence and keyword-coverage thresholds."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

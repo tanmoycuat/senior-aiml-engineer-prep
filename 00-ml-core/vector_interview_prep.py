@@ -1,3 +1,5 @@
+"""Demonstrates vector math and cosine top-k retrieval for interview-style embedding questions."""
+
 from __future__ import annotations
 
 import math

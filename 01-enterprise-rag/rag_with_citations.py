@@ -1,3 +1,5 @@
+"""Builds a simple hybrid-retrieval RAG example and prints top results with source citations."""
+
 from __future__ import annotations
 
 import math

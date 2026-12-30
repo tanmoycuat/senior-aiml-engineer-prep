@@ -1,3 +1,5 @@
+"""Shows a small agentic flow (plan -> retrieve -> score -> decision) with tool allow-list checks."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

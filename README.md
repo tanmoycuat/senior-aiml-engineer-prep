@@ -57,6 +57,19 @@ python 03-agentic\simple_agent_workflow.py
 python 04-llmops\eval_gate.py
 ```
 
+## Program descriptions
+
+| Program | What it does |
+|---|---|
+| `00-ml-core\sklearn_refresh.py` | Trains and evaluates a scikit-learn logistic regression baseline with core classification metrics. |
+| `00-ml-core\pytorch_tensorflow_refresh.py` | Runs small forward-pass demos in PyTorch and TensorFlow to compare fundamentals. |
+| `00-ml-core\vector_interview_prep.py` | Demonstrates dot product, cosine similarity, and top-k vector retrieval. |
+| `01-enterprise-rag\rag_with_citations.py` | Performs hybrid retrieval scoring and prints citation-grounded top results. |
+| `02-mcp\stdio_mcp_server.py` | Implements a minimal MCP server over stdio with a finance lookup tool. |
+| `02-mcp\http_mcp_server.py` | Implements a minimal MCP-style HTTP server with auth check and tool handling. |
+| `03-agentic\simple_agent_workflow.py` | Shows a basic agent pipeline with tool-policy checks and risk decisioning. |
+| `04-llmops\eval_gate.py` | Applies an evaluation gate using citation and keyword coverage checks. |
+
 ## Topic-focused interview prep
 
 - **scikit-learn refresh** (`00-ml-core\sklearn_refresh.py`)  

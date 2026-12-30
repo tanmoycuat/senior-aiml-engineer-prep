@@ -1,3 +1,5 @@
+"""Exposes a minimal MCP-compatible HTTP endpoint with API-key checking and one lookup tool."""
+
 from __future__ import annotations
 
 import os

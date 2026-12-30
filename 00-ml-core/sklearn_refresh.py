@@ -1,3 +1,5 @@
+"""Trains and evaluates a scikit-learn logistic regression baseline on a standard dataset."""
+
 from __future__ import annotations
 
 from sklearn.datasets import load_breast_cancer

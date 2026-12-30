@@ -1,3 +1,5 @@
+"""Runs minimal PyTorch and TensorFlow forward passes to compare core deep-learning basics."""
+
 from __future__ import annotations
 
 
