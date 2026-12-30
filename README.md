@@ -113,6 +113,7 @@ curl -X POST http://127.0.0.1:8000/mcp ^
 
 - [Scikit-learn (sklearn) vs PyTorch vs TensorFlow](https://pythonresources.com/guides/scikit-learn-vs-pytorch-vs-tensorflow/)
 - [Latest interview questions (2026)](docs/latest-interview-questions-2026.md)
+- [Latest interview answers (2026, yellow-highlighted)](docs/latest-interview-answers-2026.md)
 
 ## Interview-facing outcomes
 
