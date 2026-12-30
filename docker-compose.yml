@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  mcp-http:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mcp-http-example
+    ports:
+      - "8000:8000"
+    environment:
+      MCP_API_KEY: "replace-with-strong-key"

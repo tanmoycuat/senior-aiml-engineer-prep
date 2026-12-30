@@ -1,0 +1,74 @@
+# Senior AI/ML Engineer Prep (3 Months)
+
+This folder is a hands-on prep repository scaffold for roles requiring:
+
+- Model Context Protocol (MCP)
+- Agentic AI systems
+- Enterprise RAG
+- Python + MLOps/LLMOps
+- Docker + Kubernetes readiness
+- AWS/Azure certification alignment
+
+## Structure
+
+```text
+senior-aiml-engineer-prep/
+  01-enterprise-rag/
+  02-mcp/
+  03-agentic/
+  04-llmops/
+  Dockerfile
+  docker-compose.yml
+  requirements.txt
+```
+
+## 12-week program
+
+1. **Weeks 1-2 (Python + ML Core)**  
+   Python, pandas/NumPy/sklearn refresh, PyTorch/TensorFlow basics, metrics.
+2. **Weeks 3-5 (Enterprise RAG)**  
+   Hybrid retrieval, reranking, grounded citations, vector indexes.
+3. **Weeks 6-8 (Agentic + MCP)**  
+   Build MCP servers/clients over stdio + HTTP, secure tools, tracing.
+4. **Weeks 9-10 (LLMOps + Platform)**  
+   Evaluation gates, regression checks, Docker/K8s packaging, CI/CD.
+5. **Weeks 11-12 (Certification + Capstone)**  
+   AI-102 or AWS MLS-C01 prep and a production-style capstone.
+
+## Quick start
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Run examples:
+
+```bash
+python 01-enterprise-rag\rag_with_citations.py
+python 03-agentic\simple_agent_workflow.py
+python 04-llmops\eval_gate.py
+```
+
+HTTP MCP server:
+
+```bash
+uvicorn 02-mcp.http_mcp_server:app --host 0.0.0.0 --port 8000
+```
+
+Then test:
+
+```bash
+curl -X POST http://127.0.0.1:8000/mcp ^
+  -H "Content-Type: application/json" ^
+  -d "{\"method\":\"tools/list\",\"params\":{}}"
+```
+
+## Interview-facing outcomes
+
+- Build and consume MCP servers (stdio + HTTP).
+- Implement RAG with citations and deterministic retrieval scoring.
+- Build an agentic workflow with explicit tool permissions.
+- Gate responses with quality checks before deployment.
+- Containerize examples for local and Kubernetes deployment paths.
