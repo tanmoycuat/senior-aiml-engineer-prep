@@ -34,7 +34,9 @@ senior-aiml-engineer-prep/
 4. **Weeks 9-10 (LLMOps + Platform)**  
    Evaluation gates, regression checks, Docker/K8s packaging, CI/CD.
 5. **Weeks 11-12 (Certification + Capstone)**  
-   AI-102 or AWS MLS-C01 prep and a production-style capstone.
+   Prepare for the **current** role-relevant Azure AI certification and/or the **current** AWS ML certification track, then ship a production-style capstone.
+
+> Keep certifications fresh: verify active exam names/objectives directly on Microsoft Learn and AWS Training before starting this phase.
 
 ## Quick start
 
