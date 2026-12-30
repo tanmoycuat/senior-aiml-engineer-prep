@@ -13,6 +13,7 @@ This folder is a hands-on prep repository scaffold for roles requiring:
 
 ```text
 senior-aiml-engineer-prep/
+  00-ml-core/
   01-enterprise-rag/
   02-mcp/
   03-agentic/
@@ -46,10 +47,22 @@ pip install -r requirements.txt
 Run examples:
 
 ```bash
+python 00-ml-core\sklearn_refresh.py
+python 00-ml-core\pytorch_tensorflow_refresh.py
+python 00-ml-core\vector_interview_prep.py
 python 01-enterprise-rag\rag_with_citations.py
 python 03-agentic\simple_agent_workflow.py
 python 04-llmops\eval_gate.py
 ```
+
+## Topic-focused interview prep
+
+- **scikit-learn refresh** (`00-ml-core\sklearn_refresh.py`)  
+  End-to-end classification flow: split, scale, train, evaluate, confusion matrix.
+- **PyTorch/TensorFlow refresh** (`00-ml-core\pytorch_tensorflow_refresh.py`)  
+  Minimal forward-pass and parameter inspection for both frameworks (when installed).
+- **Vector interview prep** (`00-ml-core\vector_interview_prep.py`)  
+  Dot product, cosine similarity, and top-k retrieval from a mini vector index.
 
 HTTP MCP server:
 
