@@ -109,6 +109,10 @@ curl -X POST http://127.0.0.1:8000/mcp ^
   -d "{\"method\":\"tools/list\",\"params\":{}}"
 ```
 
+## Useful links
+
+- [Scikit-learn (sklearn) vs PyTorch vs TensorFlow](https://pythonresources.com/guides/scikit-learn-vs-pytorch-vs-tensorflow/)
+
 ## Interview-facing outcomes
 
 - Build and consume MCP servers (stdio + HTTP).
