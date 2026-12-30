@@ -66,6 +66,22 @@ python 04-llmops\eval_gate.py
 - **Vector interview prep** (`00-ml-core\vector_interview_prep.py`)  
   Dot product, cosine similarity, and top-k retrieval from a mini vector index.
 
+## Why we use each library/framework
+
+| Library / framework | Why we use it in this repo | Interview angle to explain |
+|---|---|---|
+| **scikit-learn** | Fast baseline for classical ML with strong preprocessing + metrics tooling. | “I start with a reliable baseline before moving to deep learning.” |
+| **NumPy** | Core vector/matrix operations used in similarity and ML math. | “I can reason about embeddings and retrieval numerically.” |
+| **PyTorch** | Flexible deep learning framework, great for custom research/training loops. | “Best when I need model-level control and experimentation speed.” |
+| **TensorFlow/Keras** | Production-friendly deep learning stack with mature deployment paths. | “Useful for standardized pipelines and serving integration.” |
+| **FastAPI** | Lightweight API layer to expose MCP-style HTTP endpoints quickly. | “Lets me ship typed, testable AI service interfaces.” |
+| **Pydantic** | Runtime request/response validation for safer AI APIs and tool contracts. | “Guards input quality and reduces production failures.” |
+| **Uvicorn** | ASGI server for running FastAPI in dev/prod-like setups. | “Simple path from local testing to container deployment.” |
+| **Docker** | Reproducible environment for local and CI execution. | “Eliminates ‘works on my machine’ issues for ML systems.” |
+| **Kubernetes (target platform)** | Scales and operates model/API workloads with health checks and rollouts. | “I can deploy AI workloads reliably under production constraints.” |
+
+For enterprise builds, this foundation maps directly to vector DB integrations, reranking, observability, and evaluation gates.
+
 HTTP MCP server:
 
 ```bash
